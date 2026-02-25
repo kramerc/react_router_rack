@@ -1,0 +1,24 @@
+PATH
+  remote: ..
+  specs:
+    react_router_rack (0.1.0)
+      nodo (~> 1.8)
+
+GEM
+  remote: https://rubygems.org/
+  specs:
+    logger (1.7.0)
+    nodo (1.8.2)
+      logger
+    rack (3.2.5)
+
+PLATFORMS
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  rack
+  react_router_rack!
+
+BUNDLED WITH
+   2.6.1
